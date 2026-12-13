@@ -1,0 +1,1861 @@
+{
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+    "type": "image",
+    "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A public safety awareness style ad emphasizing home safety through furniture anchoring. An adult woman stands proudly in the foreground holding a cordless power drill across her arms, while a young toddler plays safely with building blocks on the floor in the background near a white chest of drawers with a small illuminated lamp.",
+    "on_screen_text": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "objects_and_people": {
+      "people": [
+        {
+          "description": "Mature woman with short dark hair, wearing a dark red cardigan, floral blouse, burgundy trousers, gold necklace, and rings, standing with crossed arms holding a power drill.",
+          "pose": "Standing facing forward, looking directly at the camera, holding a drill."
+        },
+        {
+          "description": "Toddler sitting on the floor in the lower left area, wearing a brown striped long-sleeve shirt and blue pants.",
+          "pose": "Sitting on the floor playing with colorful toy wooden blocks."
+        }
+      ],
+      "items": [
+        "Black and orange cordless electric drill",
+        "White 5-drawer wooden chest of drawers / dresser",
+        "White mushroom-style illuminated table lamp",
+        "Colorful wooden building blocks (blue, green, red, yellow, natural wood)"
+      ]
+    },
+    "scene_setting": "A simple indoor home environment against a plain grey wall and grey floor, featuring modern white furniture and child play area.",
+    "notable_details_or_addresses": "Part of a home safety/furniture tip-over prevention campaign (commonly associated with IKEA safety initiatives). No explicit brand logos, contact numbers, or URLs are displayed on screen."
+  },
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+    "type": "video",
+    "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "duration_ms": 10005,
+    "sampled_timestamps_ms": [
+      200,
+      1500,
+      3000,
+      4500,
+      6500,
+      9000,
+      9505
+    ],
+    "visual_summary": "The ad promotes Starbucks Rewards and the order-ahead/scheduled pickup feature. It begins with a customer holding a cold Starbucks matcha beverage, transitions to a user holding a smartphone with car keys outdoors, demonstrates the app UI for picking a specific pickup time slot (e.g. 11:10-11:15), and finishes with a call-to-action to download the app.",
+    "opening_scene_0_to_3s": "A smiling woman wearing a green sweater and matching green nail polish holds up an iced Starbucks drink while text asks 'Coffee break? We've got you.'",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A smiling customer hands forward a cold Starbucks iced drink.",
+        "on_screen_text": "STARBUCKS® REWARDS | Coffee"
+      },
+      {
+        "timestamp_sec": 1.5,
+        "visual": "The customer continues holding out her green iced drink, smiling brightly.",
+        "on_screen_text": "STARBUCKS® REWARDS | Coffee break? We've got you."
+      },
+      {
+        "timestamp_sec": 3.0,
+        "visual": "Close-up of a customer wearing a denim jacket, holding a smartphone and car keys outdoors.",
+        "on_screen_text": "STARBUCKS® REWARDS | Order ahead in the app"
+      },
+      {
+        "timestamp_sec": 4.5,
+        "visual": "Close-up macro view of swirling coffee foam and crema.",
+        "on_screen_text": "STARBUCKS® REWARDS | Pick the time that works for you"
+      },
+      {
+        "timestamp_sec": 6.5,
+        "visual": "Overlay of the Starbucks app feature allowing users to select a specific pickup window (e.g. 11:10-11:15).",
+        "on_screen_text": "STARBUCKS® REWARDS | Pick the time that works for you | Pickup time: 3-6 mins or schedule (11:10-11:15)"
+      },
+      {
+        "timestamp_sec": 9.0,
+        "visual": "Final call-to-action frame set against a swirling espresso crema background.",
+        "on_screen_text": "STARBUCKS® REWARDS | Download the app and join"
+      },
+      {
+        "timestamp_sec": 9.51,
+        "visual": "End card displaying the final CTA with fine print at the bottom.",
+        "on_screen_text": "STARBUCKS® REWARDS | Download the app and join"
+      }
+    ],
+    "key_demo_or_cta_moment": "The key feature demonstration occurs at 6.50s showing the app interface feature to schedule a pickup time window (3-6 mins or customized time like 11:10-11:15), leading directly to the closing CTA 'Download the app and join'."
+  },
+  "media/att/bring-your-phone-still-1448495016928983.jpg": {
+    "type": "image",
+    "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "AT&T promotional ad featuring multiple hands holding different colored smartphones against a solid blue background.",
+    "on_screen_text": "AT&T, Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines, AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply.",
+    "objects_and_people": "Multiple hands (diverse skin tones), five smartphones in various colors (white, yellow, turquoise, orange, green-ish), rings on fingers, watch on wrist.",
+    "scene_setting": "Solid vibrant blue background typical of AT&T branding.",
+    "notable_details_or_addresses": "None"
+  },
+  "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+    "type": "video",
+    "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      817,
+      1835,
+      3370
+    ],
+    "visual_summary": "A promotional video showcasing Calico Critters toys, specifically featuring the Cozy Cottage, highlighting the dollhouse and its animal figures both in an animated outdoor setting and being played with by children indoors.",
+    "opening_scene_0_to_3s": "The video opens with a whimsical exterior shot of the Calico Critters Cozy Cottage surrounded by a large family of animal figures on a grassy lawn under a bright blue sky, with the brand logo 'Calico Critters' prominently displayed in the upper left corner.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "An outdoor diorama shot of the Calico Critters Cozy Cottage with numerous animal figurines gathered outside.",
+        "on_screen_text": "Calico Critters"
+      },
+      {
+        "timestamp_sec": 0.82,
+        "visual": "A continuation of the outdoor cottage diorama with the Calico Critters characters in front of the house.",
+        "on_screen_text": "Calico Critters"
+      },
+      {
+        "timestamp_sec": 1.83,
+        "visual": "A transition to a real-world setting where a young girl and boy are happily playing with the physical Cozy Cottage toy on a table.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 3.37,
+        "visual": "Close-up of the young boy interacting with the toy cottage, opening the front door to reveal a critter figurine inside.",
+        "on_screen_text": "※Actual product may differ in design and specifications"
+      }
+    ],
+    "key_demo_or_cta_moment": "The key product demo moment occurs when children are shown playing with the actual toy cottage in a real-world indoor setting, demonstrating interactive features like opening and closing the front door and revealing figures inside."
+  },
+  "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+    "type": "video",
+    "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "duration_ms": 43072,
+    "sampled_timestamps_ms": [
+      200,
+      1216,
+      2633,
+      3400
+    ],
+    "visual_summary": "A video following a sisters' getaway trip featuring quick clips in an airport terminal, a car driving at night, and walking outdoors while holding luggage and personal items.",
+    "opening_scene_0_to_3s": "The video opens with a woman walking quickly and happily through a large modern airport terminal towards the camera, followed by an enthusiastic hug and reunion with her sister.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A woman with curly hair walking fast towards the camera in a spacious airport terminal.",
+        "on_screen_text": "Being a long"
+      },
+      {
+        "timestamp_sec": 1.22,
+        "visual": "An affectionate embrace and reunion between the two sisters in the airport terminal.",
+        "on_screen_text": "distance sister is"
+      },
+      {
+        "timestamp_sec": 2.63,
+        "visual": "A POV shot from inside a car driving on a road or bridge at night with city lights in the background.",
+        "on_screen_text": "actually be illegal"
+      },
+      {
+        "timestamp_sec": 3.4,
+        "visual": "A first-person perspective looking down while walking outside, carrying a green structured bag or case.",
+        "on_screen_text": "actually be illegal"
+      }
+    ],
+    "key_demo_or_cta_moment": "The opening sequence highlights the emotional reunion and travel theme, setting up a lifestyle getaway narrative where travel gear and portable accessories are showcased."
+  },
+  "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+    "type": "video",
+    "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      500,
+      1200,
+      3366
+    ],
+    "visual_summary": "A 15-second marketing video demonstrating how Lovable replaces messy group chat scheduling with a dedicated tool, starting with a chaotic crew chat interface and transitioning into a clean prompt box where the user types a request.",
+    "opening_scene_0_to_3s": "The video opens with a hook highlighting the pain point of disorganized shift sorting, showing a group chat UI with messages about shift covers and lateness.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A chat card showing Damson & Rye crew messages about shifts, with text fading in at the top.",
+        "on_screen_text": "Still sorting shifts in..."
+      },
+      {
+        "timestamp_sec": 0.5,
+        "visual": "The full hook question is displayed above the chat interface showing chaotic shift coordination.",
+        "on_screen_text": "Still sorting shifts in the group chat?"
+      },
+      {
+        "timestamp_sec": 1.2,
+        "visual": "The chat interface disappears and is replaced by an AI prompt input box saying 'Ask Lovable...'.",
+        "on_screen_text": "Still sorting shifts in the group chat?"
+      },
+      {
+        "timestamp_sec": 3.37,
+        "visual": "Text is being typed into the prompt box to create a shared shift schedule.",
+        "on_screen_text": "Still sorting shifts in the group chat?"
+      }
+    ],
+    "key_demo_or_cta_moment": "The transition from the messy group chat UI to the clean 'Ask Lovable...' prompt box, demonstrating how the product streamlines shift management through simple text prompts."
+  },
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+    "type": "image",
+    "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A clean, modern B2B marketing advertisement for Postman, featuring bold typography, a gradient orange background on the left fading to white, and a product guide mockup on the right.",
+    "on_screen_text": "POSTMAN, A faster way to tame API sprawl., Platform engineering tips for a growing API footprint., Read the guide, Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
+    "objects_and_people": "Postman logo (orange circle with a white silhouette), an illustrated mockup of a guide or book cover depicting financial services graphics (bank building, currency symbols, and API nodes), and an orange Call-to-Action button.",
+    "scene_setting": "Digital marketing creative with a gradient warm orange and white background suitable for tech and enterprise software promotion.",
+    "notable_details_or_addresses": "None"
+  },
+  "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+    "type": "image",
+    "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A clean, modern B2B SaaS marketing ad for Ramp, showcasing AI spend visibility and tracking features on a soft green gradient background with floating product UI elements.",
+    "on_screen_text": [
+      "ramp",
+      "AI spend changed. Know why.",
+      "Trace changes by provider and model.",
+      "Insights",
+      "AI token spend",
+      "Overview",
+      "Briefing",
+      "API keys",
+      "People",
+      "Total spend",
+      "$106K",
+      "+32%",
+      "Price per million tokens",
+      "$9.51",
+      "-17%",
+      "Cursor",
+      "$1,090",
+      "2.46B",
+      "Output tokens"
+    ],
+    "objects_and_people": [
+      "Floating white UI cards representing a software dashboard",
+      "Product logo for Ramp in the top left",
+      "Data metrics and visual charts including spend amounts and token counts"
+    ],
+    "scene_setting": "Abstract, smooth soft-focus gradient background shifting from dark green to olive, creating a professional and sleek technological atmosphere",
+    "notable_details_or_addresses": "Features specific software metrics like AI token spend, output tokens (2.46B), and third-party integrations like Cursor"
+  },
+  "media/github/one-patch-every-repo-1029248403561261.mp4": {
+    "type": "video",
+    "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      585,
+      1370,
+      2665
+    ],
+    "visual_summary": "A product demonstration of the GitHub Copilot App showing how a user can select multiple repositories to scale a single change across the stack.",
+    "opening_scene_0_to_3s": "The video starts with the GitHub Copilot App interface displayed, with animated text appearing progressively: 'A single change, scaled across the stack.'",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "GitHub Copilot App window displayed with the start of the title text.",
+        "on_screen_text": "GITHUB COPILOT APP\nA single"
+      },
+      {
+        "timestamp_sec": 0.58,
+        "visual": "The interface remains steady while the text updates to include more words.",
+        "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the"
+      },
+      {
+        "timestamp_sec": 1.37,
+        "visual": "Camera zooms in slightly towards the input area of the app, and a mouse cursor hovers over 'Select repositories'.",
+        "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack."
+      },
+      {
+        "timestamp_sec": 2.67,
+        "visual": "The mouse cursor clicks 'Select repositories' and a dropdown menu appears showing repository options like github/release-dashboard and github/release-api.",
+        "on_screen_text": "GITHUB COPILOT APP\nA single change, scaled across the stack."
+      }
+    ],
+    "key_demo_or_cta_moment": "The cursor clicking on 'Select repositories' to open the repository selection dropdown menu, demonstrating multi-repo management."
+  },
+  "media/draftkings/battle-royale-app-1697032385453118.jpg": {
+    "type": "image",
+    "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A promotional advertisement for DraftKings 'Battle Royale' featuring a dark, scaly or metallic dragon-skin textured background, orange banner accents, and prominent white and orange typography.",
+    "on_screen_text": "INTRODUCING, BATTLE ROYALE, GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT). 18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com, DRAFT KINGS, NFL Official Daily Fantasy Partner of the NFL",
+    "objects_and_people": "No people. Objects include the DraftKings logo, an orange crown icon, NFL shield logo, and decorative orange corner framing brackets.",
+    "scene_setting": "Dark fantasy-themed digital advertisement background with layered metallic/scaly textures resembling armor or dragon scales.",
+    "notable_details_or_addresses": "Gambling helpline numbers and URLs present: 1-800-GAMBLER, 877-8-HOPENY, ccpg.org, draftkings.com"
+  },
+  "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+    "type": "image",
+    "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A promotional New Balance advertisement featuring three shopping bags with holiday-themed colors against a solid light beige background. The New Balance logo is centered at the top, followed by promotional discount text and fine print at the bottom.",
+    "on_screen_text": "Up to 40% off select styles. New Balance logo at top. Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer.",
+    "objects_and_people": "Three New Balance shopping bags: a small white bag on the left with red tissue paper, a medium red bag in the center with white tissue paper, and a medium grey/purple bag on the right with white tissue paper.",
+    "scene_setting": "A clean, minimalist studio product shot with a solid neutral light beige background and soft grounding shadows beneath the shopping bags.",
+    "notable_details_or_addresses": "The advertisement specifies promotional dates from November 19, 2026 through December 28, 2026, and mentions newbalance.com."
+  },
+  "media/puma/app-exclusive-drops-1080446293931056.jpg": {
+    "type": "image",
+    "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A young woman wearing a black and white Puma tracksuit top leaning against a white block, looking at a smartphone she is holding. The background is lit with a vibrant purple hue in a studio setting.",
+    "on_screen_text": "",
+    "objects_and_people": [
+      "One young woman with braided hair",
+      "Smartphone held in hands",
+      "Puma black and white jacket",
+      "White block furniture or prop",
+      "Puma logo in the top right corner"
+    ],
+    "scene_setting": "A modern photo or video studio with pink and purple lighting, featuring a white backdrop and a white pedestal or block.",
+    "notable_details_or_addresses": "The white Puma jumping cat logo is visible in the top right corner and on the chest of the jacket."
+  },
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+    "type": "image",
+    "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A clean product shot of a single white and navy blue Nike Air Monarch sneaker positioned horizontally against a plain white background, casting a soft shadow underneath.",
+    "on_screen_text": "AIR",
+    "objects_and_people": "One sneaker (Nike Air Monarch IV in white/navy), no people present.",
+    "scene_setting": "Minimalist studio setting with a pure white background and neutral lighting.",
+    "notable_details_or_addresses": "The shoe features the iconic Nike swoosh in navy blue on the side, perforated toe box detailing, and the word 'AIR' embossed near the heel."
+  },
+  "media/puma/app-early-access-1829335934289583.jpg": {
+    "type": "image",
+    "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "width": 600,
+    "height": 314,
+    "visual_summary": "A Puma promotional image featuring two models posing in a retro-styled room. The Puma logo is in the top left corner. A man sits on a speaker in the foreground wearing a matching track suit and red sneakers, while a woman stands in the background wearing a patterned top and red plaid skirt.",
+    "on_screen_text": "Puma logo",
+    "objects_and_people": [
+      "Two people (one man, one woman)",
+      "Puma logo",
+      "Boombox stereo",
+      "Wooden table",
+      "Electric fan",
+      "Metal utility cart",
+      "Red speaker box",
+      "Wall art and posters",
+      "Red and patterned athletic clothing",
+      "Red sneakers"
+    ],
+    "scene_setting": "A vintage-themed indoor room with textured yellow-brown walls, concrete flooring, retro furnishings including a boombox on a wooden table, posters, and a rolling metal utility cart.",
+    "notable_details_or_addresses": "None"
+  },
+  "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+    "type": "video",
+    "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "duration_ms": 53939,
+    "sampled_timestamps_ms": [
+      200,
+      2200,
+      4600,
+      7300
+    ],
+    "visual_summary": "Two sisters training together for a 5K race, showcasing JBL Soundgear open-ear audio devices while discussing their running journey and training dynamic.",
+    "opening_scene_0_to_3s": "A woman in pink athletic wear walking outside on a sunny street, holding running glasses and wearing JBL Soundgear open-ear headphones, talking about signing up for a 5K with her runner sister.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A woman walking outdoors in a residential area, wearing a pink running outfit and holding running gear.",
+        "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+      },
+      {
+        "timestamp_sec": 2.2,
+        "visual": "Continuation of the outdoor walking scene under yellow autumn trees.",
+        "on_screen_text": "Signed up for a 5K with my runner sister... accidentally joined training camp"
+      },
+      {
+        "timestamp_sec": 4.6,
+        "visual": "Two sisters standing indoors in a bedroom setting, both smiling and interacting with a phone while wearing JBL open-ear earbuds.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 7.3,
+        "visual": "The sister in black athletic wear speaking to the camera indoors with the other sister in the background near a bed.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The shift from outdoor solo running preparation to indoor sister banter highlights how open-ear headphones fit into a shared fitness lifestyle and daily training routine."
+  },
+  "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+    "type": "video",
+    "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "duration_ms": 15017,
+    "sampled_timestamps_ms": [
+      200,
+      1272,
+      2744,
+      4275
+    ],
+    "visual_summary": "A stylish blond woman in a subway car pulls out a Hershey's Creme Bar from her bag, takes a bite, and continues enjoying it as the camera pans and zooms out.",
+    "opening_scene_0_to_3s": "The video opens inside a moving subway car with a blonde woman in a yellow top retrieving a Hershey's Creme Bar from her black bag, then immediately taking a bite.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A blonde woman in a yellow top and stylish glasses inside a subway car pulls a Hershey's Creme Bar out of her purse.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 1.27,
+        "visual": "Close-up shot of the woman taking a bite of the Hershey's Creme Bar.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 2.74,
+        "visual": "Medium shot of the woman standing in the subway holding and tasting the candy bar.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 4.28,
+        "visual": "Wide shot zooming out on the subway as the woman stands in the center aisle enjoying her treat amidst other passengers.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The product reveal and unboxing happens right at the opening hook (0.20s), followed immediately by the consumption demo (1.27s)."
+  },
+  "media/target/apple-holiday-assortment-1332346628909092.jpg": {
+    "type": "image",
+    "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "An Apple holiday marketing ad featuring an assortment of Apple products against a light beige background, with promotional text at the top and two dark green inset boxes containing additional products.",
+    "on_screen_text": "Give the gift of whoa!",
+    "objects_and_people": "Three iPhones in colorful cases arranged horizontally at the top center (orange, black, yellow), an iPad with a white keyboard attachment in the bottom-left dark green box, and an Apple AirTag in the bottom-right dark green box.",
+    "scene_setting": "Clean, minimalist promotional layout with a light cream/beige background and two solid dark green rectangular product cards in the lower half.",
+    "notable_details_or_addresses": "No specific store addresses or legal disclaimers visible."
+  },
+  "media/flipkart/pet-accessory-first-order-4829636330599991.jpg": {
+    "type": "image",
+    "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "width": 600,
+    "height": 396,
+    "visual_summary": "A product image featuring a round, red waist twisting disc fitness board with a textured surface designed for foot massage and exercise.",
+    "on_screen_text": null,
+    "objects_and_people": {
+      "objects": [
+        {
+          "name": "Waist twisting disc",
+          "color": "Red with white base",
+          "features": "Textured foot shapes, massage nodes, magnetic dots, and textured spikes"
+        }
+      ],
+      "people": []
+    },
+    "scene_setting": "Clean, plain white studio background isolating the product.",
+    "notable_details_or_addresses": {
+      "item_count": 1,
+      "safety_warnings": null,
+      "regional_relevance": "Universal fitness product",
+      "campaign_eligibility": "Suitable for e-commerce advertising, fitness, and health campaigns"
+    }
+  },
+  "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+    "type": "video",
+    "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      1334,
+      2869,
+      4004
+    ],
+    "visual_summary": "A woman stands outside her front door next to delivered Amazon grocery bags, transitioning to a close-up demonstration of the Amazon app on a smartphone displaying grocery savings and features.",
+    "opening_scene_0_to_3s": "A woman steps out of a house front door where several Amazon grocery paper bags are placed neatly on the porch steps.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A woman steps out of a dark-colored front door next to three paper bags labeled 'amazon grocery'.",
+        "on_screen_text": "amazon grocery"
+      },
+      {
+        "timestamp_sec": 1.33,
+        "visual": "Close-up shot of the woman speaking directly to the camera outside her home.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 2.87,
+        "visual": "A hand holding a smartphone displaying the Amazon app interface with promotional grocery visuals.",
+        "on_screen_text": "amazon, Low prices every day, amazon grocery"
+      },
+      {
+        "timestamp_sec": 4.0,
+        "visual": "Continued close-up of the smartphone showing the Amazon grocery interface and promotional messaging.",
+        "on_screen_text": "amazon, Low prices every day, amazon grocery"
+      }
+    ],
+    "key_demo_or_cta_moment": "Transition from doorstep delivery with Amazon grocery bags to the mobile app demo highlighting 'Low prices, every day'."
+  },
+  "media/target/apple-watch-series-12-1413050974101019.jpg": {
+    "type": "image",
+    "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A clean, minimalist product marketing advertisement featuring two Apple Watch Series 12 devices against a solid white background. At the top, a red badge reads 'New'. Bold black headline text sits above the watches, which are angled to show both the display screen interface and the rear sensor array. Brand and product logos appear below the watches, followed by small regulatory disclaimer text at the bottom.",
+    "on_screen_text": [
+      "New",
+      "The most accurate heart rate sensing in a wearable.",
+      "62 bpm",
+      "WATCH SERIES 12",
+      "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+    ],
+    "objects_and_people": [
+      "Two Apple Watch Series 12 units with dark metallic mesh loop bands",
+      "One watch displays a heart rate interface showing 62 bpm and an EKG graph on a red background",
+      "The other watch is angled to show the glowing green optical heart rate sensor on the back case"
+    ],
+    "scene_setting": "A minimalist studio advertisement background in solid white, optimized for product clarity and focus.",
+    "notable_details_or_addresses": "URL included in disclaimer text: http://apple.com/HRAccuracy"
+  },
+  "media/cursor/demo-first-review-1533986461599660.mp4": {
+    "type": "video",
+    "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "duration_ms": 26368,
+    "sampled_timestamps_ms": [
+      200,
+      1856,
+      3912,
+      6986
+    ],
+    "visual_summary": "A person sitting at a desk with a laptop, speaking directly to the camera or reviewing something, transitioning from a wide shot showing the room setup and laptop to closer medium-close up shots focusing on his expressions.",
+    "opening_scene_0_to_3s": "The video opens with a wide shot of a man in front of a laptop at a desk, with a chalkboard and framed art on the wall behind him, gesturing and speaking as he introduces the demo/review.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Wide shot showing the man sitting at a wooden desk with a closed/partially open laptop, talking and gesturing with his hands in front of a chalkboard and framed pictures.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 1.86,
+        "visual": "Slightly closer medium shot as the man continues speaking and looking towards the laptop screen.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 3.91,
+        "visual": "Closer medium-close up shot of the man's face and upper torso, looking down slightly and speaking thoughtfully.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 6.99,
+        "visual": "Medium-close up shot continuing the conversation, with the speaker making hand gestures while talking.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The opening frames establish the conversational product review setting before diving deeper into the software demonstration and reactions."
+  },
+  "media/renault/discover-kangoo-28046608111677272.jpg": {
+    "type": "image",
+    "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A vertical marketing advertisement featuring a white Renault Kangoo Van against a minimalist grey studio background with soft lighting.",
+    "on_screen_text": "RENAULT KANGOO VAN",
+    "objects_and_people": "A white Renault Kangoo Van with black front bumper trim, black side mirrors, and steel wheels. The Renault diamond logo is visible on the front grille and prominently in the bottom right corner.",
+    "scene_setting": "A clean, minimalist automotive studio setup with a gradient grey background and floor lighting casting a soft shadow beneath the vehicle.",
+    "notable_details_or_addresses": "License plate reads 'KANGOO VAN'. Renault logo appears in white in the bottom right corner."
+  },
+  "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+    "type": "image",
+    "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A woman in a rust-colored top stands in an office environment with a puzzled or unimpressed expression, looking towards wisps of smoke rising from a small beaker on a wooden tray with coffee beans. She holds a white coffee mug. The LinkedIn logo is visible along with bold marketing text.",
+    "on_screen_text": "Cut the bull$pend. LinkedIn",
+    "objects_and_people": {
+      "people": [
+        {
+          "description": "Woman with blonde hair, wearing a rust-colored long-sleeve shirt and layered gold necklaces, looking up thoughtfully or skeptically while holding a white mug."
+        }
+      ],
+      "objects": [
+        {
+          "name": "white coffee mug",
+          "count": 1
+        },
+        {
+          "name": "glass beaker",
+          "count": 1
+        },
+        {
+          "name": "wooden tray",
+          "count": 1
+        },
+        {
+          "name": "coffee beans",
+          "count": "multiple scattered around the beaker"
+        },
+        {
+          "name": "smoke/steam",
+          "count": "prominent wisps rising from the beaker"
+        },
+        {
+          "name": "slate/stone slab",
+          "count": 1
+        }
+      ]
+    },
+    "scene_setting": "Modern office space with glass partitions, soft overhead lighting, and a counter or table surface in the foreground.",
+    "notable_details_or_addresses": {
+      "campaign_eligibility": "Suitable for general professional and B2B marketing; the word 'bull$pend' uses a dollar sign to playfully reference wasted ad spend.",
+      "regional_relevance": "English text, globally applicable B2B marketing theme.",
+      "product_demo_clarity": "Metaphorical setup involving coffee and smoke to illustrate cutting unnecessary business spending.",
+      "safety_warnings": "None",
+      "ab_creative_comparisons": "Focuses on cost efficiency, B2B messaging, and ROI tone."
+    }
+  },
+  "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+    "type": "video",
+    "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "duration_ms": 10005,
+    "sampled_timestamps_ms": [
+      200,
+      584,
+      600,
+      1368,
+      1400,
+      2600,
+      2704
+    ],
+    "visual_summary": "A festive Cadbury Secret Santa vertical advertisement with a signature purple background, falling snow dots, and a playful Santa character peeking from the side.",
+    "opening_scene_0_to_3s": "The video opens with a purple background featuring floating white dots resembling snow, the Cadbury Secret Santa branding, and the main call-to-action inviting viewers to send a free gift secretly.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Cadbury purple background with white snow dots, headline text at the top, Cadbury Secret Santa logo in the center, and search instructions at the bottom.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa. Search Cadbury Secret Santa."
+      },
+      {
+        "timestamp_sec": 0.58,
+        "visual": "Continuation of the opening purple frame with falling snow animation and branding elements unchanged.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa. Search Cadbury Secret Santa."
+      },
+      {
+        "timestamp_sec": 0.6,
+        "visual": "Stable view of the purple promotional graphic with branding and legal terms at the very bottom.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa. Search Cadbury Secret Santa."
+      },
+      {
+        "timestamp_sec": 1.37,
+        "visual": "An illustrated Santa Claus character wearing a red hat peeks in from the right edge of the screen, gesturing playfully.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa. Search Cadbury Secret Santa."
+      },
+      {
+        "timestamp_sec": 1.4,
+        "visual": "Santa character holding position on the right side against the purple background.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa. Search Cadbury Secret Santa."
+      },
+      {
+        "timestamp_sec": 2.6,
+        "visual": "Santa character remains peeking from the right side, maintaining the playful Secret Santa theme.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa. Search Cadbury Secret Santa."
+      },
+      {
+        "timestamp_sec": 2.7,
+        "visual": "Slight framing or animation adjustment of Santa peeking from the right margin.",
+        "on_screen_text": "Send a free gift secretly to someone special. Cadbury Secret Santa. Search Cadbury Secret Santa."
+      }
+    ],
+    "key_demo_or_cta_moment": "The core call-to-action is prominently displayed throughout: 'Send a free gift secretly to someone special' and 'Search Cadbury Secret Santa', accompanied by brand logos and legal terms at the bottom."
+  },
+  "media/linkedin/designed-to-work-1117316390974202.jpg": {
+    "type": "image",
+    "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A vertical LinkedIn marketing ad featuring a man reclining deeply in an unconventional, modern green armchair with his feet propped up. He is holding a laptop on his lap. Bold marketing text is overlaid on the left side of the image.",
+    "on_screen_text": "Cut the bull$pend. Linked in",
+    "objects_and_people": "One man wearing a red/orange sweater, blue trousers, and dark shoes; a modern green sculptural armchair; a laptop computer resting on his lap; a watch on his wrist.",
+    "scene_setting": "An office or modern indoor space with wooden flooring and neutral-colored walls, featuring large windows in the background.",
+    "notable_details_or_addresses": "The use of the stylized word 'bull$pend' utilizing a dollar sign for the 's' as part of a campaign messaging about spending reduction."
+  },
+  "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+    "type": "video",
+    "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "duration_ms": 6057,
+    "sampled_timestamps_ms": [
+      200,
+      1376,
+      2953,
+      3483
+    ],
+    "visual_summary": "A fast-paced, high-energy music video-style commercial showcasing Hershey's creme bars, transitioning from product close-ups featuring manicured hands holding different candy flavors to energetic group dance sequences inside a subway train car.",
+    "opening_scene_0_to_3s": "The video opens with dynamic product shots. At 0.20s, a hand with stylized nails holds up a Hershey's Salted Caramel Creme King Size bar. At 1.38s, another hand holds a Hershey's Affogato King Size bar. The camera framing is tight and punchy, highlighting the packaging and product details.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A close-up of a person's hand with black and white manicured nails holding a Hershey's Salted Caramel Creme candy bar against a blurred subway or interior background.",
+        "on_screen_text": "HERSHEY'S Salted Caramel Creme, milk chocolate with salted caramel creme filling"
+      },
+      {
+        "timestamp_sec": 1.38,
+        "visual": "A close-up of a person's hand with light purple/white manicured nails holding a Hershey's Affogato candy bar.",
+        "on_screen_text": "HERSHEY'S Affogato, milk chocolate with espresso flavored caramel and vanilla creme filling"
+      },
+      {
+        "timestamp_sec": 2.95,
+        "visual": "The scene cuts wide to show three young women dancing energetically inside a moving subway train car, holding onto overhead rails and posing.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 3.48,
+        "visual": "A continuation of the subway dance sequence, showing the women moving and lip-syncing or dancing in sync within the train carriage.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The opening seconds function as the product showcase/demo, explicitly presenting the Hershey's Creme Bar variants (Salted Caramel Creme and Affogato) before transitioning into lifestyle/dance performance footage."
+  },
+  "media/nvidia/ai-factory-build-1713723466935127.jpg": {
+    "type": "image",
+    "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A close-up marketing image featuring a young Black woman with long braided red/brown hair wearing a black long-sleeved top, interacting with a high-end enterprise server rack system. She is opening or adjusting a specialized server module.",
+    "on_screen_text": "NVIDIA branding visible on the vertical handle of the server module.",
+    "objects_and_people": "One person (a Black woman with long braided red hair, wearing a black top, hoop earrings, and a black headband), a data center server rack with dark gray/black slotted servers on the left, and a specialized gold/textured server enclosure with NVIDIA branding on the right.",
+    "scene_setting": "A modern, high-tech data center or server room environment with organized server infrastructure.",
+    "notable_details_or_addresses": "Clear view of enterprise AI hardware interaction, featuring visible NVIDIA product branding on the server handles. No regional addresses or safety warnings present."
+  },
+  "media/postman/api-platform-guide-908447204974668.jpg": {
+    "type": "image",
+    "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A clean, modern B2B marketing graphic for Postman featuring an orange gradient background, bold black headline, descriptive subtitle, a prominent orange CTA button, and a visual representation of a guide cover detailing API platform engineering.",
+    "on_screen_text": "POSTMAN, A faster way to tame API sprawl., Platform engineering tips for a growing API footprint., Read the guide, API Platform Engineering: From API Sprawl to Governed by Default",
+    "objects_and_people": "Postman logo (orange circle with stylized astronaut figure), illustrated guide book cover, orange CTA button, graphic illustrations of browser windows/icons related to API management and governance",
+    "scene_setting": "Digital ad graphic with a warm orange-to-white gradient background, professionally aligned typography, and a digital mockup of a downloadable guide on the right side",
+    "notable_details_or_addresses": "No physical addresses shown; features branding elements for Postman targeting developers and platform engineers"
+  },
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+    "type": "video",
+    "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "duration_ms": 6059,
+    "sampled_timestamps_ms": [
+      200,
+      275,
+      750,
+      1700,
+      2400,
+      2625,
+      3500
+    ],
+    "visual_summary": "A festive Cadbury Secret Santa Postal Service window opens up, revealing a postal worker who holds up a purple box with the message to send a free gift secretly.",
+    "opening_scene_0_to_3s": "The purple postal window curtain rolls up to reveal the postal worker inside a festive, decorated sorting room, who then holds up a purple gift box with promotional text.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A purple postal service window with a closed purple blind showing the Cadbury Secret Santa logo.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service"
+      },
+      {
+        "timestamp_sec": 0.28,
+        "visual": "The purple blind starts rolling up.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service"
+      },
+      {
+        "timestamp_sec": 0.75,
+        "visual": "The postal worker pulls up the blind completely, revealing himself in front of shelves and a Christmas tree.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service"
+      },
+      {
+        "timestamp_sec": 1.7,
+        "visual": "The postal worker holds up a purple package in front of him.",
+        "on_screen_text": "Send a free gift secretly"
+      },
+      {
+        "timestamp_sec": 2.4,
+        "visual": "The postal worker continues holding the purple package, speaking to the camera.",
+        "on_screen_text": "Send a free gift secretly"
+      },
+      {
+        "timestamp_sec": 2.62,
+        "visual": "Slight variation as the worker holds and gestures toward the package.",
+        "on_screen_text": "Send a free gift secretly"
+      },
+      {
+        "timestamp_sec": 3.5,
+        "visual": "The postal worker maintains his pose holding the purple gift box.",
+        "on_screen_text": "Send a free gift secretly"
+      }
+    ],
+    "key_demo_or_cta_moment": "The worker holding up the purple package with the on-screen text 'Send a free gift secretly' at 1.70s."
+  },
+  "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+    "type": "image",
+    "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A studio product photograph of a young male model wearing a black Nike polo shirt and black pants against a plain light gray background.",
+    "on_screen_text": "None",
+    "objects_and_people": "One male model with dark curly hair, wearing a black short-sleeved Nike polo shirt with a white Nike swoosh logo embroidered on the left chest, and dark trousers.",
+    "scene_setting": "A minimalist photo studio setting with a solid, neutral off-white or light gray background, lit softly from the front.",
+    "notable_details_or_addresses": "The brand logo visible is the white Nike swoosh on the black polo shirt. No promotional badges, pricing, or regional text elements are present."
+  },
+  "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+    "type": "video",
+    "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "duration_ms": 46315,
+    "sampled_timestamps_ms": [
+      200,
+      3086,
+      6373,
+      7153
+    ],
+    "visual_summary": "A creator speaks directly to the camera explaining Stripe Payment Links, transitioning from a talking head intro to showing product screen recordings of the Stripe dashboard interface.",
+    "opening_scene_0_to_3s": "A man wearing glasses and a cap speaks directly to the camera in a room, with dynamic caption text appearing on screen reading 'TESTING'.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Creator talking head close-up",
+        "on_screen_text": "TESTING"
+      },
+      {
+        "timestamp_sec": 3.09,
+        "visual": "Creator talking head close-up continuation",
+        "on_screen_text": "BUSINESS,"
+      },
+      {
+        "timestamp_sec": 6.37,
+        "visual": "Stripe dashboard screen recording split-screen above the creator talking head, showing the Payment Links overview page.",
+        "on_screen_text": "I USE"
+      },
+      {
+        "timestamp_sec": 7.15,
+        "visual": "Stripe dashboard screen recording showing the 'Create a payment link' configuration menu and preview pane above the creator.",
+        "on_screen_text": "LINKS"
+      }
+    ],
+    "key_demo_or_cta_moment": "Transitioning from creator talking head intro to displaying the Stripe Payment Links dashboard interface to demonstrate how to create a checkout page in a few clicks."
+  },
+  "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+    "type": "video",
+    "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      1731,
+      3662,
+      4212
+    ],
+    "visual_summary": "A group therapy setting where a woman speaks to participants about relationships, while characters discuss communication challenges, transitioning to smartphone demonstrations and messaging features.",
+    "opening_scene_0_to_3s": "A woman sits in a chair speaking to group therapy attendees, with the opening title 'SAMSUNG presents' overlaid on the screen.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A woman with long hair gestures while speaking in a therapy setting, with 'SAMSUNG presents' text centered.",
+        "on_screen_text": "SAMSUNG presents"
+      },
+      {
+        "timestamp_sec": 1.73,
+        "visual": "A man on a blue sofa talks animatedly while holding a smartphone, with other participants nearby.",
+        "on_screen_text": "Will"
+      },
+      {
+        "timestamp_sec": 3.66,
+        "visual": "The woman in the chair continues speaking and gesturing towards the group participants.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 4.21,
+        "visual": "A closer shot focusing on the woman reacting and talking to members of the group.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The introduction of characters interacting in a group setting to set up smartphone communication and messaging features as the core narrative."
+  },
+  "media/draftkings/football-season-app-1321092556798997.jpg": {
+    "type": "image",
+    "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "DraftKings marketing ad featuring a dark themed background with football field markings, displaying a winning amount of $50,000 and a mobile phone UI showing a fantasy lineup.",
+    "on_screen_text": "DRAFTKINGS, Official Daily Fantasy Partner of the NFL, THIS PLAYER WON $50,000 WITH ONE $3 LINEUP, Could your lineup be next? Play for BIG weekly prizes., Winning lineup for NFL Play-Action contest, WINNING LINEUP!, GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT). 18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com. *Prize won in an NFL Classic contest on 10/11/26. As of 11/10/26, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average-results for details on average results.",
+    "objects_and_people": "DraftKings logo, NFL logo, smartphone displaying fantasy football app interface with player list and scores, 'WINNING LINEUP!' circular badge.",
+    "scene_setting": "Dark textured background overlaid with a football field graphic showing yard lines and numbers.",
+    "notable_details_or_addresses": "Gambling helpline numbers included: 1-800-GAMBLER, 877-8-HOPENY, (888) 789-7777, ccpg.org, draftkings.com/average-results."
+  },
+  "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+    "type": "video",
+    "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "duration_ms": 6016,
+    "sampled_timestamps_ms": [
+      200,
+      1340,
+      2880,
+      3470
+    ],
+    "visual_summary": "A festive, hand-drawn animated video featuring characters with angel wings and dancing reindeer enjoying Red Bull during holiday celebrations.",
+    "opening_scene_0_to_3s": "An upbeat holiday scene showing animated characters and dancing reindeer under Christmas lights, transitioning into a close-up of a reindeer holding and drinking a Red Bull can.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Two people with angel wings and two dancing reindeer celebrate in front of a holiday light string with musical notes floating around.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 1.34,
+        "visual": "The human characters start holding up Red Bull cans while dancing alongside the reindeer.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 2.88,
+        "visual": "Close-up of a reindeer wearing a pink-and-white scarf, holding a Red Bull can behind its back while dancing.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 3.47,
+        "visual": "Close-up of the reindeer raising the Red Bull can to take a drink, clearly showing the Red Bull branding on the can.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The reindeer holding and drinking from the branded Red Bull can at 2.88s and 3.47s, highlighting product integration during the festive party."
+  },
+  "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+    "type": "video",
+    "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      1334,
+      2869,
+      3753
+    ],
+    "visual_summary": "A woman walks out of her house to find Amazon grocery delivery bags waiting at her doorstep, then transitions to showing the Amazon app on a smartphone displaying grocery savings and features.",
+    "opening_scene_0_to_3s": "A woman exits her front door into a porch area, discovering multiple 'amazon grocery' branded paper bags neatly placed on her doormat.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A woman stepping out of her front door toward three Amazon grocery delivery bags on the doorstep.",
+        "on_screen_text": "amazon grocery"
+      },
+      {
+        "timestamp_sec": 1.33,
+        "visual": "Close-up shot of the woman smiling as she steps outside.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 2.87,
+        "visual": "Close-up of a smartphone held in hand showcasing the Amazon grocery shopping interface with promotional graphics.",
+        "on_screen_text": "amazon, Low prices, every day., amazon grocery"
+      },
+      {
+        "timestamp_sec": 3.75,
+        "visual": "Slight variation in the smartphone screen showing the Amazon app layout and grocery bag graphic.",
+        "on_screen_text": "amazon, Low prices, every day., amazon grocery"
+      }
+    ],
+    "key_demo_or_cta_moment": "Transitioning from physical Amazon grocery delivery bags at the doorstep to the Amazon mobile app interface highlighting everyday low prices for groceries."
+  },
+  "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+    "type": "image",
+    "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+    "width": 512,
+    "height": 452,
+    "visual_summary": "A bunch of metallic shiny balloons in a mix of purple and gold colors against a plain white background.",
+    "on_screen_text": "s-100891401",
+    "objects_and_people": "Metallic balloons (approximately 7 visible balloons, combining gold and shiny deep purple colors). No people are present.",
+    "scene_setting": "Isolated product studio shot with a plain white background.",
+    "notable_details_or_addresses": "Product SKU code 's-100891401' printed at the bottom left corner."
+  },
+  "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": {
+    "type": "video",
+    "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "duration_ms": 49633,
+    "sampled_timestamps_ms": [
+      200,
+      1033,
+      2267,
+      3717
+    ],
+    "visual_summary": "The video starts with a dark, obscured opening hook showing the silhouette of a leatherette phone case. As the video progresses, particles and texture gather to reveal a maroon stack-style leatherette phone case with camera control buttons and the DailyObjects logo.",
+    "opening_scene_0_to_3s": "A dark silhouette of a phone case emerges from particles against a minimalist dark background, building mystery and focus around the product texture.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A dark, silhouetted vertical phone case shape emerging from the darkness.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 1.03,
+        "visual": "Particles and texture swirling around a dark maroon vertical phone case structure against a gray background.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 2.27,
+        "visual": "Close-up of the bottom corner of the maroon case, revealing the DailyObjects brand logo and circular button details as particles settle.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 3.72,
+        "visual": "Full view of the maroon leatherette phone case featuring a large camera cutout section at the top and multiple textured buttons at the bottom.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The product reveal sequence transitions from a completely dark, obscured silhouette (0.20s) to a fully formed, textured maroon leatherette phone case with branding and button details (3.72s), highlighting the product's premium build and aesthetic."
+  },
+  "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": {
+    "type": "image",
+    "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A marketing advertisement featuring a woman demonstrating the hazard of an unanchored dresser tipping over with all drawers open.",
+    "on_screen_text": "Anchoring furniture keeps homes safer",
+    "objects_and_people": {
+      "people": [
+        {
+          "description": "Middle-aged woman wearing glasses, a red cardigan, a floral patterned blouse, and dark pants, pointing warningly at the tilting dresser."
+        }
+      ],
+      "furniture": [
+        {
+          "item": "White 4-drawer dresser",
+          "state": "Tipping forward, all four drawers open with contents inside, demonstrating a tip-over hazard."
+        }
+      ],
+      "decor_and_accessories": [
+        "Table lamp",
+        "Framed picture",
+        "Stuffed animal toy",
+        "Green glass vase",
+        "Dried floral elements"
+      ]
+    },
+    "scene_setting": "A minimalist studio setting with a plain grey wall and grey floor, highlighting the safety demonstration.",
+    "notable_details_or_addresses": "The ad explicitly communicates a safety warning about anchoring furniture to prevent tip-over accidents, featuring IKEA-style minimalist furniture."
+  },
+  "media/stripe/get-paid-without-code-956203527035969.mp4": {
+    "type": "video",
+    "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "duration_ms": 25920,
+    "sampled_timestamps_ms": [
+      200,
+      1975,
+      4150,
+      5125
+    ],
+    "visual_summary": "An animated marketing video by Stripe featuring minimal blue and white graphic elements, text transitions, and motion graphics to convey building faster and launching sooner.",
+    "opening_scene_0_to_3s": "The video starts on a solid blue background displaying text 'Now that you' transitioning into 'Now that you can build faster' accompanied by abstract geometric arc and concentric circle animations.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Solid blue background with minimalist white curved lines and partial text 'Now that you'",
+        "on_screen_text": "Now that you"
+      },
+      {
+        "timestamp_sec": 1.98,
+        "visual": "Concentric circle graphic animation centered on a solid blue background",
+        "on_screen_text": "Now that you can build faster"
+      },
+      {
+        "timestamp_sec": 4.15,
+        "visual": "A white dot resting on a horizontal line graphic with text at the top left",
+        "on_screen_text": "Launch sooner with Stripe"
+      },
+      {
+        "timestamp_sec": 5.12,
+        "visual": "The horizontal line curves upward dynamically with the white dot rolling along it",
+        "on_screen_text": "Launch sooner with Stripe"
+      }
+    ],
+    "key_demo_or_cta_moment": "The animated line and ball graphic transition from static to dynamic motion, reinforcing the messaging of speed, building faster, and launching sooner with Stripe."
+  },
+  "media/amul/parbhani-parlour-1705825387657865.jpg": {
+    "type": "image",
+    "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "An advertisement for a new Amul Parlour featuring an illustration of an Amul store storefront against a light blue sky with clouds. Below the storefront, a white banner with a red location pin indicates the new location address.",
+    "on_screen_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amul Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+    ],
+    "objects_and_people": [
+      "Amul storefront in red and white stripes",
+      "Amul Girl cartoon mascot standing on the roof",
+      "Two male shopkeepers wearing red polo shirts inside the parlour",
+      "Refrigeration units and shelves stocked with Amul products",
+      "Red location pin icon"
+    ],
+    "scene_setting": "A vibrant digital illustration combining a branded Amul retail parlour storefront with a clean sky background and a bottom information panel indicating a local launch in Parbhani, Maharashtra.",
+    "notable_details_or_addresses": "Address specified: Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra -431401."
+  },
+  "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+    "type": "image",
+    "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+    "width": 1080,
+    "height": 1440,
+    "visual_summary": "A young man holding a Dunkin' breakfast sandwich in a paper wrapper in one hand and an iced coffee with an orange straw in the other, about to take a bite, against an outdoor architectural backdrop.",
+    "on_screen_text": "trying Dunkin's $6 Meal Deal",
+    "objects_and_people": "One young adult male with dark hair and a beard, wearing a blue t-shirt and a silver chain necklace. Holding a breakfast sandwich in a branded Dunkin' paper bag and an iced coffee cup with a clear lid and orange straw.",
+    "scene_setting": "Outdoor daytime urban setting, with neutral-colored paneled doors or architectural walls in the background.",
+    "notable_details_or_addresses": "Dunkin' branding is clearly visible on the sandwich wrapper and the iced coffee cup."
+  },
+  "media/lovable/tools-that-fit-35s-1553684446562893.mp4": {
+    "type": "video",
+    "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+    "duration_ms": 34633,
+    "sampled_timestamps_ms": [
+      200,
+      3433,
+      7067,
+      7767
+    ],
+    "visual_summary": "A tech creator introduces a custom AI booking assistant built on Lovable specifically designed for hair salons to capture client appointments after hours.",
+    "opening_scene_0_to_3s": "The speaker speaks directly to the camera in a room setup, hooking the viewer about running a salon business.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A young man talking directly to the camera with hand gestures.",
+        "on_screen_text": "if you run a salon"
+      },
+      {
+        "timestamp_sec": 3.43,
+        "visual": "The same speaker continuing his pitch to the camera.",
+        "on_screen_text": "after you've closed."
+      },
+      {
+        "timestamp_sec": 7.07,
+        "visual": "Camera cuts to a laptop screen displaying a web app for Atelier Hair Studio with an AI booking assistant chat pop-up.",
+        "on_screen_text": "So I built this on Lovable."
+      },
+      {
+        "timestamp_sec": 7.77,
+        "visual": "Closer view of the laptop screen showing the AI Booking Assistant interface with interactive options.",
+        "on_screen_text": "So I built this on Lovable."
+      }
+    ],
+    "key_demo_or_cta_moment": "Transitioning from talking-head format to showcasing the working product demo built on Lovable, featuring an interactive AI booking assistant chat widget for a hair salon."
+  },
+  "media/apple/android-trade-in-1059952120380116.jpg": {
+    "type": "image",
+    "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A clean product rendering of two black smartphones displayed against a plain white background, showing both the back and front views of the device.",
+    "on_screen_text": "None",
+    "objects_and_people": "Two black smartphones. The phone on the left shows the back with a triple-lens camera module and the Apple logo. The phone on the right shows the front screen displaying a black and white abstract geometric wallpaper.",
+    "scene_setting": "A minimalist, solid white studio background designed to highlight the product features clearly.",
+    "notable_details_or_addresses": "The camera module on the back features a distinct layout with three lenses and a flash/sensor arrangement. The front display features a pill-shaped cutout at the top."
+  },
+  "media/nike/air-monarch-work-3422506447952881.jpg": {
+    "type": "image",
+    "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A clean product shot of a single all-black Nike Air Monarch shoe presented against a plain white background, viewed from the side profile.",
+    "on_screen_text": "None",
+    "objects_and_people": "One single black leather Nike sneaker (Air Monarch model) with visible Nike swoosh logo on the side and 'AIR' lettering on the heel midsole.",
+    "scene_setting": "Studio lighting on a solid, plain white background with a soft shadow underneath the shoe.",
+    "notable_details_or_addresses": "None"
+  },
+  "media/att/bring-your-phone-video-1001434886017838.mp4": {
+    "type": "video",
+    "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "duration_ms": 12005,
+    "sampled_timestamps_ms": [
+      200,
+      633,
+      1467,
+      2700
+    ],
+    "visual_summary": "An AT&T marketing video starting with the corporate globe logo on a solid blue background, transitioning into bold white text introducing the 'Same phones. New plan.' value proposition.",
+    "opening_scene_0_to_3s": "The video opens with a clean blue background featuring the AT&T globe logo in the center, which transitions into large white text stating 'Same phones. New plan.' with a color accent on the second line.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Solid bright blue background with the AT&T globe logo centered in light blue.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 0.63,
+        "visual": "Solid bright blue background with the AT&T globe logo rendered in solid white.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 1.47,
+        "visual": "Solid bright blue background with centered white bold text.",
+        "on_screen_text": "Same phones. New plan."
+      },
+      {
+        "timestamp_sec": 2.7,
+        "visual": "Solid bright blue background with centered bold text where 'New plan.' changes from white to a darker blue shade.",
+        "on_screen_text": "Same phones. New plan."
+      }
+    ],
+    "key_demo_or_cta_moment": "The transition from the AT&T globe branding logo to the core value proposition text 'Same phones. New plan.' establishes the bring-your-own-phone marketing hook."
+  },
+  "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+    "type": "video",
+    "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      917,
+      2035,
+      4817
+    ],
+    "visual_summary": "A Samsung marketing video demonstrating Quick Share functionality between friends sitting together on a couch in a living room setting.",
+    "opening_scene_0_to_3s": "The video opens with a woman sitting on a blue couch holding a phone, with the on-screen branding text 'SAMSUNG presents' displayed prominently.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A woman with curly dark hair wearing a yellow cardigan sits on a blue couch holding a phone, next to a man holding another device. The 'SAMSUNG presents' title card overlay is visible.",
+        "on_screen_text": "SAMSUNG presents"
+      },
+      {
+        "timestamp_sec": 0.92,
+        "visual": "Slight progression of the opening frame with the woman looking towards the man while holding her phone.",
+        "on_screen_text": "SAMSUNG presents"
+      },
+      {
+        "timestamp_sec": 2.04,
+        "visual": "A medium close-up shot focusing on the man in a green button-down shirt over a white tank top as he speaks.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 4.82,
+        "visual": "A wider two-shot of both individuals on the couch as they interact and converse about sharing content.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The opening sequence establishes the relatable living room setting and Samsung branding before transitioning into the Quick Share feature demonstration between the two friends."
+  },
+  "media/github/automate-release-notes-1123269653856922.mp4": {
+    "type": "video",
+    "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "duration_ms": 11968,
+    "sampled_timestamps_ms": [
+      200,
+      625,
+      1450,
+      2170
+    ],
+    "visual_summary": "A software product demonstration of the GitHub Copilot App showing the automations dashboard, where a mouse cursor navigates to click the 'New automation' button to set up recurring tasks.",
+    "opening_scene_0_to_3s": "Shows the GitHub Copilot App interface with the headline 'Put repetitive work on auto-repeat.' and a cursor moving toward the 'New automation' button.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Full view of the GitHub Copilot App Automations dashboard with a mouse cursor on the right side.",
+        "on_screen_text": "GITHUB COPILOT APP \n Put repetitive"
+      },
+      {
+        "timestamp_sec": 0.62,
+        "visual": "Dashboard view with complete headline displayed, cursor hovering near the top right.",
+        "on_screen_text": "GITHUB COPILOT APP \n Put repetitive work on auto-repeat."
+      },
+      {
+        "timestamp_sec": 1.45,
+        "visual": "Zoomed-in view of the Automations dashboard interface focusing on the top header and 'New automation' button.",
+        "on_screen_text": "GITHUB COPILOT APP \n Put repetitive work on auto-repeat."
+      },
+      {
+        "timestamp_sec": 2.17,
+        "visual": "The mouse cursor clicks on the 'New automation' green button in the top right of the dashboard.",
+        "on_screen_text": "GITHUB COPILOT APP \n Put repetitive work on auto-repeat."
+      }
+    ],
+    "key_demo_or_cta_moment": "The mouse cursor clicks the 'New automation' button at 2.17s to initiate creating a new recurring workflow."
+  },
+  "media/apple/iphone-trade-in-1446205074020714.jpg": {
+    "type": "image",
+    "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A clean product rendering of a white smartphone shown from two angles simultaneously: the back of the device featuring a triple-camera module and Apple logo, and the front showing the display with a pill-shaped notch and abstract white background wallpaper.",
+    "on_screen_text": null,
+    "objects_and_people": "One smartphone shown in two views (front and back).",
+    "scene_setting": "Plain, minimalist solid white background highlighting the device design.",
+    "notable_details_or_addresses": "The back camera module features a distinct raised rectangular housing with three lenses, flash, and sensor. The front display features a pill-shaped cutout at the top center."
+  },
+  "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+    "type": "video",
+    "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "duration_ms": 30016,
+    "sampled_timestamps_ms": [
+      200,
+      1540,
+      3280,
+      4100
+    ],
+    "visual_summary": "The video showcases the Calico Critters Country Home playset, demonstrating how the house opens up and rotates to reveal fully furnished interior rooms with animal figurines.",
+    "opening_scene_0_to_3s": "The video starts with an establishing shot of the closed Calico Critters dollhouse against a cozy background, with the brand logo prominently displayed at the top under festive holiday borders.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Establishing shot of the Calico Critters Country Home closed and viewed from the exterior front.",
+        "on_screen_text": "Calico Critters"
+      },
+      {
+        "timestamp_sec": 1.54,
+        "visual": "Slight zoom-in on the closed house exterior, highlighting the detailed architecture and roof.",
+        "on_screen_text": "Calico Critters"
+      },
+      {
+        "timestamp_sec": 3.28,
+        "visual": "The house begins to unfold and open apart, giving a glimpse of interior rooms and figurines inside.",
+        "on_screen_text": "Calico Critters"
+      },
+      {
+        "timestamp_sec": 4.1,
+        "visual": "The dollhouse is fully opened wide, revealing multiple furnished rooms, miniature furniture, and several Calico Critters animal figures.",
+        "on_screen_text": "Calico Critters"
+      }
+    ],
+    "key_demo_or_cta_moment": "The key product demo moment occurs when the house opens up and expands (between 3.28s and 4.10s) to reveal the detailed interior rooms and figurines, demonstrating the toy's transformable play features."
+  },
+  "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+    "type": "image",
+    "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+    "width": 720,
+    "height": 1280,
+    "visual_summary": "A promotional advertisement image for a mint-flavored drink series featuring three distinct beverages arranged on a light blue surface, decorated with holiday-themed elements like Christmas ornaments and a folded red paper tree.",
+    "on_screen_text": "The word 'Mint' is written in a stylized, cursive blue font near the top center, with a small red star dotting the letter 'i'.",
+    "objects_and_people": "Three beverage containers: one tall glass with milk foam and cookie crumbles, one shorter glass with whipped cream and cookie crumbles, and one short glass with ice and black pearls (boba). Accompanying props include a stack of chocolate sandwich cookies (Oreo-style), fresh mint leaves in the bottom left, a blue glittery Christmas bauble, a red folded paper Christmas tree on the right, a blue star-shaped ornament, and a red shiny spherical ornament.",
+    "scene_setting": "A studio product shot set against a solid pastel blue background/surface, lit brightly with soft shadows to give a clean, festive, and refreshing vibe.",
+    "notable_details_or_addresses": "No specific brand logos (like Gong Cha) are explicitly visible in this cropped view, but the style matches seasonal beverage campaigns. No store addresses or safety warnings are present."
+  },
+  "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+    "type": "image",
+    "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A Ford Pro UK marketing advertisement featuring an orange Ford Ranger Plug-In Hybrid parked against a dramatic mountainous and overcast landscape background. The bottom half of the ad is a solid black block with bold blue promotional text and white branding elements.",
+    "on_screen_text": "DO MORE. BOOK A 72HR TEST DRIVE. FORD RANGER PLUG-IN HYBRID, Colour coded door handles not UK specification, READY SET Ford, 2026 Ford Ranger PHEV, WHAT CAR? VAN OF THE YEAR AWARDS 2026, BEST PICK-UP TRUCK FORD RANGER",
+    "objects_and_people": "One orange pickup truck (Ford Ranger Plug-In Hybrid), award badges, reflections on wet ground",
+    "scene_setting": "Outdoor mountainous landscape with overcast skies, misty hills, and a wet asphalt or rocky terrain in the foreground",
+    "notable_details_or_addresses": "Includes disclaimer text 'Colour coded door handles not UK specification', and award badges from 'What Car? Van of the Year Awards 2026'"
+  },
+  "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
+    "type": "video",
+    "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "duration_ms": 10005,
+    "sampled_timestamps_ms": [
+      200,
+      1550,
+      3300,
+      4750
+    ],
+    "visual_summary": "A Starbucks promotional video demonstrating mobile app ordering and flexible payment options featuring holiday drinks, app UI, and festive branding.",
+    "opening_scene_0_to_3s": "The video opens with an app screen showing a Starbucks mobile order review with items like Iced Gingerbread Chai Latte and Iced Caffé Latte, encouraging users to order and pay through the app.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A smartphone displays the Starbucks app order review screen showing items and store location details against a cream background with gold star accents.",
+        "on_screen_text": "Order in the app"
+      },
+      {
+        "timestamp_sec": 1.55,
+        "visual": "The smartphone app interface remains on screen while additional text copy is added to the top heading.",
+        "on_screen_text": "Order in the app & pay your way"
+      },
+      {
+        "timestamp_sec": 3.3,
+        "visual": "Transition from the phone UI to a close-up display of three delicious Starbucks holiday beverages in festive cups and clear cups with whipped cream.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 4.75,
+        "visual": "The same trio of holiday beverage cups is displayed with updated marketing text highlighting payment choices.",
+        "on_screen_text": "Pay with cash, card or the app"
+      }
+    ],
+    "key_demo_or_cta_moment": "Transitioning from app interface demonstration ('Order in the app') to showcasing the actual seasonal drinks while highlighting payment flexibility ('Pay with cash, card or the app')."
+  },
+  "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+    "type": "video",
+    "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "duration_ms": 27861,
+    "sampled_timestamps_ms": [
+      200,
+      1606,
+      3412,
+      5172
+    ],
+    "visual_summary": "A video featuring interviews or discussions with people in a casual office setting, discussing agentic workflows or AI review tools.",
+    "opening_scene_0_to_3s": "Starts with a young man in a green sweater sitting at a wooden table in an office environment, speaking to the camera.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A man in a green sweater sitting at a table talking.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 1.61,
+        "visual": "The same man continuing to speak in the office setting.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 3.41,
+        "visual": "Cut to a different man with dark curly hair in a dark blue sweater speaking.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 5.17,
+        "visual": "A closer shot of the same man with curly hair explaining a point directly to the camera.",
+        "on_screen_text": ""
+      }
+    ],
+    "key_demo_or_cta_moment": "The opening sequence establishes conversational context through individual speaker cuts before transitioning into product demonstrations or workflow explanations later in the video."
+  },
+  "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+    "type": "image",
+    "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A clean, modern B2B financial software marketing ad for Ramp featuring UI dashboard mockups overlaid on a smooth, gradient green-grey background.",
+    "on_screen_text": "ramp, AI costs. Clearer ownership., See spend by team, project or key where available., $884K spent this week, Claude Opus 4.6, $598,400, Opus 4.6, Highest spend, 984M, Total tokens consumed",
+    "objects_and_people": "White floating UI cards displaying financial metrics, spending graphs, and token consumption data for AI tools (Claude Opus 4.6).",
+    "scene_setting": "Abstract, minimalist digital advertisement with a blurred soft-focus gradient background.",
+    "notable_details_or_addresses": "Features the Ramp company logo at the top left and highlights AI spend tracking capabilities ($884K spent this week, 984M tokens consumed)."
+  },
+  "media/target/airpods-max-product-still-1136690552479592.jpg": {
+    "type": "image",
+    "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A clean, minimalist product still shot featuring two white wireless earbuds against a plain white background.",
+    "on_screen_text": "The letter 'R' is subtly printed near the bottom stem of the right earbud.",
+    "objects_and_people": "Two white wireless earbuds (resembling AirPods 4), shown from different angles with black mesh acoustic grilles and black sensors.",
+    "scene_setting": "Solid, seamless white background, typical of high-end consumer electronics advertising.",
+    "notable_details_or_addresses": "Clear view of the acoustic mesh openings, charging contacts at the bottom of the stem, and the subtle 'R' indicator on the right earbud."
+  },
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+    "type": "image",
+    "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A close-up marketing shot featuring a woman wearing a black blazer and dark shirt, holding and displaying a maroon leatherette phone case on a smartphone.",
+    "on_screen_text": "None",
+    "objects_and_people": {
+      "people": [
+        "One woman holding the phone and case"
+      ],
+      "objects": [
+        "Maroon leatherette phone case with cutouts and camera module protection",
+        "Smartphone",
+        "Black blazer",
+        "Dark top",
+        "Dark pants/skirt",
+        "Wristwatch with brown leather strap",
+        "Ring on finger"
+      ],
+      "item_counts": {
+        "phone_case": 1,
+        "smartphone": 1
+      }
+    },
+    "scene_setting": "Indoor studio setting with professional lighting highlighting the texture and color of the phone case and the person's professional attire.",
+    "notable_details_or_addresses": {
+      "brand_visible": "Small logo mark on the bottom corner of the phone case",
+      "safety_warnings": "None",
+      "regional_relevance": "Global tech accessories marketing"
+    }
+  },
+  "media/target/airpods-max-sound-waves-3648227128660176.jpg": {
+    "type": "image",
+    "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A clean, minimalist product marketing ad featuring multiple nested pairs of AirPods Max headphones arranged symmetrically to mimic sound waves or a rainbow arch.",
+    "on_screen_text": "Apple logo followed by \"AirPods Max 2\"",
+    "objects_and_people": "Five pairs of nested AirPods Max headphones in varying pastel colors (beige, peach, light purple, grey/blue, dark slate) with no people present.",
+    "scene_setting": "Solid plain white or very light gray studio background with high key lighting, typical of Apple product advertisements.",
+    "notable_details_or_addresses": "None"
+  },
+  "media/red-bull/festive-plans-2-4732549503647523.mp4": {
+    "type": "video",
+    "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "duration_ms": 6016,
+    "sampled_timestamps_ms": [
+      200,
+      1340,
+      2880,
+      3470
+    ],
+    "visual_summary": "An animated, festive-themed video featuring cartoon characters and reindeer dancing and holding Red Bull cans under holiday string lights, transitioning into a close-up product focus where a character holds a Red Bull can.",
+    "opening_scene_0_to_3s": "The video opens with animated reindeer and festive characters dancing joyfully beneath holiday lights, establishing an energetic and cheerful party atmosphere.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "Cartoons and reindeer dancing together against a white background with festive string lights and music notes.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 1.34,
+        "visual": "The characters lift Red Bull cans up in celebration while continuing their festive dance.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 2.88,
+        "visual": "Close-up shot from behind a reindeer wearing a pink scarf, holding a Red Bull can near its lower back.",
+        "on_screen_text": ""
+      },
+      {
+        "timestamp_sec": 3.47,
+        "visual": "Close-up shot of the reindeer lifting the Red Bull can up near its shoulder with the Red Bull logo clearly visible.",
+        "on_screen_text": "Red Bull"
+      }
+    ],
+    "key_demo_or_cta_moment": "The key product demo moment occurs at 3.47s where the Red Bull can is prominently featured close-up with the brand logo clearly legible."
+  },
+  "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+    "type": "image",
+    "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "width": 1080,
+    "height": 1920,
+    "visual_summary": "A close-up shot of a man holding up an Anker Soundcore Aeroclip earbud toward the camera in an indoor setting. The product is in focus in the foreground while the man's face is slightly blurred.",
+    "on_screen_text": "The Anker",
+    "objects_and_people": [
+      "A man wearing a dark t-shirt with partial white lettering visible",
+      "Anker Soundcore Aeroclip open-ear headphones held up in the man's hand"
+    ],
+    "scene_setting": "An indoor room with neutral walls and a decorative round artwork or mirror frame hanging in the background.",
+    "notable_details_or_addresses": null
+  },
+  "media/nvidia/ai-factory-roi-1124811817134233.jpg": {
+    "type": "image",
+    "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A brightly lit server room or data center corridor with rows of server racks on the left and a grated raised floor. Long fluorescent or LED strip lights line the ceiling, illuminating the aisle.",
+    "on_screen_text": null,
+    "objects_and_people": {
+      "objects": [
+        "server racks",
+        "servers",
+        "cables",
+        "grated raised flooring",
+        "ceiling light fixtures",
+        "doors at the end of the corridor"
+      ],
+      "people": []
+    },
+    "scene_setting": "An indoor data center facility, featuring rows of high-density server equipment, modern architectural lighting, and a clean, industrial aesthetic.",
+    "notable_details_or_addresses": {
+      "addresses": null,
+      "notable_details": [
+        "golden-brown faceplates or covers on lower sections of the primary server racks",
+        "extensive cable management visible at the top of racks",
+        "perforated or grated floor panels typical of enterprise cooling systems"
+      ]
+    }
+  },
+  "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+    "type": "image",
+    "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "width": 640,
+    "height": 1136,
+    "visual_summary": "A close-up marketing image featuring a smartwatch or wearable device with a dark screen reflecting soft purple and blue light, with one glowing teal orb, displaying a messaging notification bubble at the bottom.",
+    "on_screen_text": "You're glowing 10:01 AM",
+    "objects_and_people": [
+      "Smartwatch or wearable device with curved edges and a reddish-brown casing",
+      "Digital message bubble in dark green resembling a messaging app notification with double checkmarks"
+    ],
+    "scene_setting": "Minimalist studio setup with a solid peach or pinkish background and soft lighting highlighting the curved device edges.",
+    "notable_details_or_addresses": "The message bubble includes a timestamp (10:01 AM) and read receipts (two blue checkmarks), demonstrating clear messaging integration."
+  },
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+    "type": "image",
+    "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A marketing advertisement featuring the exterior and interior storefront view of an Amul ice cream parlour, set against a light blue and dark blue background with promotional text and icons.",
+    "on_screen_text": "Amul, Real Milk. Real Ice Cream., अमूल, Ice-cream Parlour, The Taste of India, Real Milk Real Ice Cream, YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU., PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "objects_and_people": "Amul store front, orange chairs, small round tables, interior wall graphics, ice cream cup icons, ice cream popsicle icons",
+    "scene_setting": "A modern, brightly lit ice cream parlour exterior view with glass windows showing yellow-orange seating and counters inside, layered over a blue promotional poster background.",
+    "notable_details_or_addresses": "Address provided at the bottom: PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+  },
+  "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+    "type": "image",
+    "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A split-panel promotional image featuring a young male model wearing Bose sport open earbuds in a coastal blue color. The top panel shows the model from the chest up, wearing a zip-up jacket, looking slightly away from the camera. The bottom panel is a close-up shot focusing on the earbud worn in his ear.",
+    "on_screen_text": "Flex a cool hue, BOSE, Sport Open Earbuds",
+    "objects_and_people": "One young male model, blue Bose sport open earbuds, dark blue zip-up windbreaker jacket, turquoise shirt under the jacket",
+    "scene_setting": "Minimalist studio background with a light blue tone, highlighting the coastal color theme of the product.",
+    "notable_details_or_addresses": "Clear product demo showing how the open-ear design hooks around the ear, branding elements visible with the Bose logo."
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+    "type": "image",
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A promotional marketing image for CHAGEE showcasing their Tiramisu Teas, specifically highlighting the tea'aramisu Matcha Latte in two variations: without cap (labeled 1) and with cap (labeled 2). The image is styled like a Polaroid photo set against a textured light-colored background.",
+    "on_screen_text": [
+      "CHAGEE",
+      "1 tea'aramisu Matcha Latte",
+      "(earthy, creamy, smooth)",
+      "2 tea'aramisu Matcha Latte with Cap",
+      "(layered, creamy, indulgent)",
+      "tiramisu base",
+      "Matcha tea base",
+      "silky cap"
+    ],
+    "objects_and_people": [
+      "CHAGEE logo featuring an illustrated face inside a red circle",
+      "Two plastic cups containing beverage variants with the CHAGEE brand name printed on them",
+      "Cup 1: Shows a layered drink with a matcha tea base and a lighter creamy layer, topped with visible green matcha foam",
+      "Cup 2: Shows a similar layered drink with a 'silky cap' top layer resembling cocoa powder or tiramisu topping"
+    ],
+    "scene_setting": "A clean, minimalist promotional layout with a textured, off-white background framing a central dark-brown product photograph styled like an instant polaroid print.",
+    "notable_details_or_addresses": "Handwritten-style font annotations pointing to specific drink components (tiramisu base, Matcha tea base, silky cap) with numbered callouts (1 and 2) corresponding to the menu item descriptions at the top and bottom."
+  },
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+    "type": "image",
+    "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "An ad featuring a mature woman standing next to a white chest of drawers that is tilting forward dangerously because all its drawers are pulled open. The woman is pointing at the furniture, gesturing warningly, emphasizing the risk of tipping over if not wall-anchored.",
+    "on_screen_text": null,
+    "objects_and_people": {
+      "people": [
+        "One middle-aged woman wearing a red cardigan, floral top, and dark pants, gesturing with her finger."
+      ],
+      "furniture": [
+        "One white 4-drawer chest leaning precariously forward with open drawers."
+      ],
+      "decor_and_items": [
+        "A lamp, a framed photo, decorative dried branches, a green decorative glass ball, and a stuffed toy dog hanging out of the top drawer."
+      ],
+      "cup_or_item_counts": {
+        "drawers_open": 4,
+        "decorative_objects": 5
+      }
+    },
+    "scene_setting": "A minimalist studio background with neutral grey walls and floor, designed to focus entirely on home safety and furniture wall-anchoring.",
+    "notable_details_or_addresses": {
+      "safety_warnings": "Demonstrates the extreme hazard of furniture tipping over when multiple drawers are opened without being secured to the wall.",
+      "brand_context": "Typical safety campaign imagery by IKEA regarding wall-anchoring furniture.",
+      "addresses": null
+    }
+  },
+  "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+    "type": "image",
+    "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A festive Lindt Christmas advertisement featuring a decorated Christmas tree set against a rich red background with wrapped holiday gifts at its base.",
+    "on_screen_text": "Lindt Chocolate Gifts Delivered to your Door",
+    "objects_and_people": [
+      "Christmas tree",
+      "Wrapped holiday gifts/boxes",
+      "Gold star tree topper",
+      "Red ribbons and bows",
+      "Ornaments",
+      "Garland"
+    ],
+    "scene_setting": "Indoor holiday setting with deep red walls, red curtains, and warm festive lighting.",
+    "notable_details_or_addresses": "Prominent gold Lindt branding logo placed near the top of the Christmas tree."
+  },
+  "media/meesho/first-order-offer-953573607005202.jpg": {
+    "type": "image",
+    "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+    "width": 512,
+    "height": 386,
+    "visual_summary": "A flat lay product photograph of a traditional Indian ethnic wear set for young girls, consisting of a red blouse, a white and gold skirt (lehenga/pavadai), and a matching dupatta or scarf.",
+    "on_screen_text": "10022669",
+    "objects_and_people": "Red short-sleeve blouse with intricate gold embroidery on the chest, a voluminous white flared skirt with a thick golden and red border at the bottom and a drawstring with red tassels, and a folded white shawl or dupatta with a golden border. No people are present.",
+    "scene_setting": "Clean, plain white background studio shot suitable for e-commerce cataloging.",
+    "notable_details_or_addresses": "Product code '10022669' is visible in the bottom-left corner."
+  },
+  "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+    "type": "image",
+    "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A vertical marketing ad for IKEA focusing on family safety, featuring a woman standing next to a tilted white dresser with open drawers to demonstrate the danger of unanchored furniture.",
+    "on_screen_text": "Anchoring furniture keeps homes safer",
+    "objects_and_people": [
+      "One middle-aged woman wearing a red cardigan, patterned blue top, and maroon pants, gesturing with her index finger raised",
+      "One white four-drawer dresser (chest of drawers) shown leaning forward with drawers pulled out",
+      "A plush stuffed dog toy resting in the top open drawer",
+      "A small framed photo, a white lamp, dried plants, and a green decorative glass ball on top of the dresser",
+      "Various items stored inside the open drawers including clothing and blankets"
+    ],
+    "scene_setting": "A minimalist studio setting with a neutral grey wall and floor background, designed to highlight the furniture safety demonstration.",
+    "notable_details_or_addresses": "The ad explicitly illustrates a tip-over hazard where an unanchored dresser leans forward under the weight of open drawers and items, demonstrating why wall-anchoring is necessary for child and home safety."
+  },
+  "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+    "type": "image",
+    "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A marketing image featuring a white electric van (Ford E-Transit Custom) parked on a city street at dusk or dawn. The rear doors of the van are wide open, illuminating the cargo area which is filled with boxes. Two people are standing at the back of the van, interacting with the cargo. The bottom half of the image features a black background with bold blue and white promotional text.",
+    "on_screen_text": "CLOCK IN, FULLY CHARGED, Discover more today, ALL-ELECTRIC FORD E-TRANSIT CUSTOM, READY SET Ford",
+    "objects_and_people": "A white Ford E-Transit Custom van with open rear doors, two people (one wearing a vest and dark jacket, the other in a white t-shirt and jeans with an apron), blue-lit cargo bay containing stacked boxes and crates, street pavement, storefront exterior.",
+    "scene_setting": "Urban street scene at dusk or early morning outside a commercial building or storefront, featuring ambient street lighting.",
+    "notable_details_or_addresses": "No specific postal addresses visible, but European architectural style suggests a UK or European urban setting."
+  },
+  "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+    "type": "image",
+    "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "width": 338,
+    "height": 600,
+    "visual_summary": "A vertical digital ad featuring a white Renault Kangoo E-Tech Electric van parked outdoors on an asphalt surface between colorful buildings against a clear blue sky.",
+    "on_screen_text": "RENAULT KANGOO E-TECH ELECTRIC",
+    "objects_and_people": "A white cargo van (Renault Kangoo E-Tech Electric), and the white Renault diamond logo in the bottom right corner. No people are visible.",
+    "scene_setting": "An outdoor urban or industrial area with a blue brick building on the right, a green wall on the left, an asphalt ground surface with strong shadows, and a clear blue sky.",
+    "notable_details_or_addresses": "The Renault diamond logo watermark is prominently displayed in the bottom right corner."
+  },
+  "media/square/merchant-payment-setup-1430259711995845.jpg": {
+    "type": "image",
+    "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A Square marketing ad with bold black text and a logo on a white background at the top, and a motion-blurred image of a store interior at the bottom showing a counter transaction.",
+    "on_screen_text": "Easy to set up. Ready to sell.",
+    "objects_and_people": "Square logo, POS terminal hardware, credit card being handed over, food in checkered wrappers on the counter, blurry people representing merchants and customers.",
+    "scene_setting": "A bustling cafe or small retail shop counter during a transaction.",
+    "notable_details_or_addresses": "None visible."
+  },
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+    "type": "image",
+    "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A promotional advertisement for CHAGEE featuring a cup of Tiramisu Da Hong Pao Milk Tea with Cap, styled with handwritten notes pointing out different features.",
+    "on_screen_text": "CHAGEE, layered, creamy, indulgent, silky cap & cocoa dusting, tiramisu Base, Da Hong Pao tea, tearamisu Da Hong Pao Milk tea with Cap",
+    "objects_and_people": "One main cup of milk tea with a dark cocoa dusting on top, presented inside a tilted polaroid-style frame, alongside a smaller secondary square image showing the tea texture.",
+    "scene_setting": "A light grey textured background with brown satin fabric visible inside the polaroid frame acting as the product backdrop.",
+    "notable_details_or_addresses": "The brand logo of CHAGEE appears at the top center featuring a traditional Chinese opera mask graphic inside a red circle."
+  },
+  "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+    "type": "video",
+    "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "duration_ms": 13141,
+    "sampled_timestamps_ms": [
+      200,
+      850,
+      1900,
+      3616
+    ],
+    "visual_summary": "A dynamic product and lifestyle advertisement for the Bose Coastal Limited-Edition Collection, featuring blue-themed headphones and earbuds paired with denim fashion.",
+    "opening_scene_0_to_3s": "The video opens with a clean product display of the Bose Coastal Limited-Edition headphones and earbuds stacked on a blue glossy surface, transitioning into a stylish model wearing the headphones against a matching blue backdrop.",
+    "scenes": [
+      {
+        "timestamp_sec": "0.20",
+        "visual": "Bose headphones and earbud cases stacked neatly on a blue reflective surface with the Bose logo at the top right.",
+        "on_screen_text": "COASTAL LIMITED-EDITION COLLECTION"
+      },
+      {
+        "timestamp_sec": "0.85",
+        "visual": "A slight shift in the product lighting and reflection of the Bose coastal collection on the blue platform.",
+        "on_screen_text": "COASTAL LIMITED-EDITION COLLECTION"
+      },
+      {
+        "timestamp_sec": "1.90",
+        "visual": "A close-up shot of a female model wearing the light blue Bose wireless headphones, dressed in a denim jacket and adjusting her collar.",
+        "on_screen_text": "BOSE (logo)"
+      },
+      {
+        "timestamp_sec": "3.62",
+        "visual": "The model raises her arms dynamically in a wide denim outfit while wearing the Bose headphones, capturing an energetic vibe.",
+        "on_screen_text": "Soak up epic sound"
+      }
+    ],
+    "key_demo_or_cta_moment": "The transition from static product beauty shots of the Coastal Limited-Edition collection to a lifestyle showcase featuring the model wearing and enjoying the headphones with energetic motion."
+  },
+  "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4": {
+    "type": "video",
+    "media_path": "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+    "duration_ms": 15019,
+    "sampled_timestamps_ms": [
+      200,
+      540,
+      1280,
+      4470
+    ],
+    "visual_summary": "A 15-second Cadbury Secret Santa commercial set around a festive postal service window, featuring a postal worker interacting with customers and explaining the service.",
+    "opening_scene_0_to_3s": "The video opens on a purple Cadbury Secret Santa Postal Service window with fairy lights. At around 1.28s, a postal worker opens the shutter to reveal a festive office interior and greets the viewer.",
+    "scenes": [
+      {
+        "timestamp_sec": 0.2,
+        "visual": "A closed purple Cadbury Secret Santa Postal Service booth window decorated with festive fairy lights against a purple wall.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service"
+      },
+      {
+        "timestamp_sec": 0.54,
+        "visual": "The closed postal service booth remains shut, setting up the anticipation for the service to open.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service"
+      },
+      {
+        "timestamp_sec": 1.28,
+        "visual": "A postal worker opens the purple window shutter upwards, revealing shelves filled with packages and a Christmas tree.",
+        "on_screen_text": "Cadbury Secret Santa Postal Service"
+      },
+      {
+        "timestamp_sec": 4.47,
+        "visual": "The postal worker stands behind the open window holding up a purple sign detailing the promotion.",
+        "on_screen_text": "Send a free gift secretly"
+      }
+    ],
+    "key_demo_or_cta_moment": "The postal worker presents the core proposition ('Send a free gift secretly') through visual signage and direct address, inviting viewers to use the Cadbury Secret Santa service."
+  },
+  "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+    "type": "image",
+    "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+    "width": 1080,
+    "height": 1920,
+    "visual_summary": "A close-up vertical marketing shot showing a person's ear being fitted with an Anker Soundcore AeroClip open-ear earbud. The earbud features a decorative, jeweled outer piece adorned with sparkling crystals, resembling fine jewelry.",
+    "on_screen_text": "ANKER",
+    "objects_and_people": [
+      "Human ear and hand holding the earbud",
+      "Anker Soundcore AeroClip open-ear earbud with crystal/rhinestone embellishments in a metallic/purple finish",
+      "Fingers with manicured nails placing the earbud"
+    ],
+    "scene_setting": "Macro lifestyle product shot focusing on the ear and the jewelry-like aesthetic of the wearable audio device against a soft-focus background.",
+    "notable_details_or_addresses": "The brand logo 'ANKER' is positioned in the top-left corner. The product emphasizes fashion-forward audio accessories combining tech with jewelry design."
+  },
+  "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+    "type": "image",
+    "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+    "width": 600,
+    "height": 600,
+    "visual_summary": "A Best Buy holiday marketing ad featuring a Garmin smartwatch placed over a yellow price tag against a blue background with subtle holiday patterns and hanging yellow ornaments.",
+    "on_screen_text": "Save $250",
+    "objects_and_people": {
+      "objects": [
+        "Garmin Fenix smartwatch",
+        "Yellow price tag",
+        "Two hanging yellow holiday paper ornaments"
+      ],
+      "people": []
+    },
+    "scene_setting": "Festive holiday-themed background with blue color branding, debossed holiday icons, and yellow decorative elements.",
+    "notable_details_or_addresses": {
+      "brand": "Garmin",
+      "retailer_context": "Best Buy holiday sale format",
+      "discount_amount": "$250"
+    }
+  },
+  "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+    "type": "image",
+    "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+    "width": 480,
+    "height": 600,
+    "visual_summary": "A Square marketing ad featuring the Square logo and headline text at the top, and a photograph at the bottom showing a customer paying a cashier across a wooden counter using a Square POS terminal.",
+    "on_screen_text": "Square Switch to Square and get paid faster.",
+    "objects_and_people": "Three people visible: a smiling female cashier with red hair and glasses behind the counter, a customer with long brown hair in the foreground paying with a card, and another person partially visible in the background. Square POS hardware including a tablet stand and a card reader on the wooden counter.",
+    "scene_setting": "A bar or restaurant counter interior with a wooden bar top, wooden paneling in the background, beverage taps, and glassware.",
+    "notable_details_or_addresses": "None"
+  }
+}

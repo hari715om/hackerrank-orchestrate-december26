@@ -1,0 +1,32 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+code/.env
+*.pem
+*.key
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated submission artifacts & development transcript (per AGENTS.md / SUBMISSION.md)
+log.txt
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+output.csv
+
+# Runtime caches, checkpoints, and per-case scored traces
+code/cache/*
+!code/cache/media_index.json
+code/traces/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
